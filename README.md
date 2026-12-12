@@ -1,3 +1,5 @@
+> Imported copy of [holasoymalva/deepseek-cli](https://github.com/holasoymalva/deepseek-cli) by holasoymalva, kept for reference.
+
 # DeepSeek CLI
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
 [![npm version](https://badge.fury.io/js/run-deepseek-cli.svg)](https://www.npmjs.com/package/run-deepseek-cli)
